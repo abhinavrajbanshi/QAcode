@@ -1,0 +1,11 @@
+'''
+this is my demo text file.
+
+git init
+git add .
+git commit -m ""
+git push -u origin main
+
+git branch branch_name(Creating new branch)
+git checkout branch_name(Switching branch)
+'''
